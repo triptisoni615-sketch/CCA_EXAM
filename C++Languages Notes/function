@@ -1,0 +1,225 @@
+// #include<iostream>
+// using namespace std;
+//     void hello();
+//         void hello(){
+//             cout<<"Hartron Advance Skill Center, Kaithal haryana";
+//         }
+// int main(){
+//     hello();
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+// void div int a, int b;
+// void div int a, int b(){
+//     cout<<a/b;
+// }
+// int main(){
+//     div(12,6);
+//     return 0;
+// }
+
+
+// #include<iostream>
+// using namespace std;
+//     void perimeter(int a, int b);
+//     void perimeter(int a, int b){
+//         cout<<2*(a+b);
+//     }
+//     int main(){
+//         perimeter(5,9);
+//         return 0;
+//     }
+
+// #include<iostream>
+// using namespace std;
+//     void perimeter(int a);
+//     void perimeter(int a){
+//         cout<<4*a;
+//     }
+//     int main(){
+//         perimeter(5);
+//         return 0;
+//     }
+
+// #include<iostream>
+// using namespace std;
+//     void perimeter(int a, int b);
+//     void perimeter(int a, int b){
+//         cout<<2*(a+b);
+//     }
+//     int main(){
+//         perimeter(5,9);
+//         return 0;
+//     }
+
+// #include<iostream>
+// using namespace std;
+// void even();
+// void even(){
+// int n  =10;
+//     for(int i=0;i<=n; i++)
+//         if(i%2==0){
+//             cout<<i<<"\n";
+//         }
+// }
+// int main(){ 
+//     even();
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+// void odd();
+// void odd(){
+// int n = 10;
+//     for(int i=0; i<=n; i++)
+//         if(i%2!=0){
+//             cout<<i<<"\n";
+//         }
+// }
+// int main(){
+//     odd();
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+// void sumEven();
+// void sumEven(){
+//     int sum =0;
+    // int n = 10;
+//     for(int i=0; i<=n; i++)
+//         if(i%2==0){
+//             sum += i;
+//             cout<<i<<"\n";
+//         }
+// }
+// int main(){
+//     sumEven();
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+// void sumOdd();
+// void sumOdd(){
+//     int sum = 0;
+//     int n= 10;
+//     for(int i=0; i<=n;i++)
+//         if(i%2!=0){
+//             sum += i;
+//             cout<<i<<"\n";
+//         }
+// }
+// int main(){
+//     sumOdd();
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+// void factorial();
+// void factorial(){
+//     int f = 1;
+//     int n =5;
+//     for(int i=1; i<=n; i++)
+//         f = f*i;
+//     cout<<f<<"\n";
+// }
+// int main(){
+//     factorial();
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+// void table();
+// void table(){
+//     int n=10;
+//     int t = 1;
+//     for(int i=0; i<=n; i++)
+//         t = n*i;
+//     cout<<t<<"\n";
+// }
+// int main(){
+//     table();
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+// void swappingwith();
+// void swappingwith(){
+//     int a, b, c;
+//     cout<<"enter value of a =\n";
+//     cin>>a;
+//     cout<<"enter value of b =\n";
+//     cin>>b;
+//     cout<<"enter value of c =\n";
+//     cin>>c;
+//     cout<<"before swappig =\n";
+//     cout<<"value of a is ="<<a<<"\n";
+//     cout<<"value of b is ="<<b<<"\n";
+//     cout<<"value of c is ="<<c<<"\n";
+//     c = a;
+//     a = b;
+//     b =  c;
+//     cout<<"after swapping =\n";
+//     cout<<"value of a is ="<<a<<"\n";
+//     cout<<"vale of is b is ="<<b<<"\n";
+//     cout<<"value of c is ="<<c<<"\n";
+// }
+// int main(){
+//     swappingwith();
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+// void swappingwithout();
+// void swappingwithout(){
+//     int a,b;
+//     cout<<"enter value of a is =\n";
+//     cin>>a;
+//     cout<<"enter vale of b is =";
+//     cin>>b;
+//     cout<<"before swapping =\n";
+//     cout<<"value of a is ="<<a<<"\n";
+//     cout<<"value of b is ="<<b<<"\n";
+//     a = a+b;
+//     b = a-b;
+//     a = a-b;
+//     cout<<"afte swapping";
+//     cout<<"value of a ="<<a<<"\n";
+//     cout<<"value of b is ="<<b<<"\n";
+// }
+// int main(){
+//     swappingwithout();
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+// void xorgateswapping();
+// void xorgateswapping(){
+//     int a,b;
+//     cout<<"enter value of a is =\n";
+//     cin>>a;
+//     cout<<"enter vale of b is =";
+//     cin>>b;
+//     cout<<"before swapping =\n";
+//     cout<<"value of a is ="<<a<<"\n";
+//     cout<<"value of b is ="<<b<<"\n";
+//     a = a^b;
+//     b = a^b;
+//     a = a^b;
+//     cout<<"afte swapping";
+//     cout<<"value of a ="<<a<<"\n";
+//     cout<<"value of b is ="<<b<<"\n";
+// }
+// int main(){
+//     xorgateswapping();
+//     return 0;
+// }

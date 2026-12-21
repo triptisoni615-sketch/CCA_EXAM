@@ -1,0 +1,243 @@
+// switch by days :-
+// #include<stdio.h>
+// int main(){
+//     int n;
+//     printf("enter any number between 1 to 7 = ");
+//     scanf("%d",&n);
+//     switch(n){
+//         case 1:
+//         printf("Monday");
+//         break;
+
+//         case  2:
+//         printf("Tuesday");
+//         break;
+
+//         case 3:
+//         printf("Wednesday");
+//         break;
+        
+//         case 4:
+//         printf("Thursday");
+//         break;
+
+//         case 5:
+//         printf("Friday");
+//         break;
+
+//         case 6:
+//         printf("Saturday");
+//         break;
+
+//         case 7:
+//         printf("Sunday");
+//         break;
+
+//         default:
+//         printf("Default case");
+//         break;
+//     }
+//     return 0;
+// }
+
+// switch by calculator formulas :-
+// #include<stdio.h>
+// int main(){
+//     int n,a,b,result;
+//     printf("enter any number between 1 to 5 = ");
+//     scanf("%d",&n);
+//     printf("enter value of a = ");
+//     scanf("%d",&a);
+//     printf("enter value of b = ");
+//     scanf("%d",&b);
+//     switch(n){
+//         case 1:
+//         result = a + b;
+//         printf("sum of a and b = %d ",result);
+//         break;
+
+//         case 2:
+//         result = a - b;
+//         printf("subtract of a and b = %d",result);
+//         break;
+
+//         case 3:
+//         result = a * b;
+//         printf("multiply of a and b = %d",result);
+//         break;
+
+//         case 4:
+//         result = a / b;
+//         printf("divide of a and b = %d",result);
+//         break;
+
+//         case 5:
+//         result = a % b;
+//         printf("modlus of a and b = %d",result);
+//         break;
+
+//         default :
+//         printf("default case ");
+//         break;
+//     }
+//     return 0;
+// }
+
+// switch by Months name :-
+// #include<stdio.h>
+// int main(){
+//     int n;
+//     printf("enter value of n between 1 to 12 = ");
+// scanf("%d",&n);
+//     switch(n){
+//         case 1:
+//         printf("Janruary");
+//         break;
+
+//         case 2:
+//         printf("February");
+//         break;
+
+//         case 3:
+//         printf("March");
+//         break;
+
+//         case 4:
+//         printf("April");
+//         break;
+
+//         case 5:
+//         printf("May");
+//         break;
+
+//         case 6:
+//         printf("June");
+//         break;
+
+//         case 7:
+//         printf("July");
+//         break;
+
+//         case 8:
+//         printf("August");
+//         break;
+
+//         case 9:
+//         printf("September");
+//         break;
+
+//         case 10:
+//         printf("October");
+//         break;
+
+//         case 11:
+//         printf("November");
+//         break;
+
+//         case 12:
+//         printf("December");
+//         break;
+
+//         default:
+//         printf("Default case");
+//         break;
+//     }
+//     return 0;
+// }
+
+// switch by conditional statement
+// #include<stdio.h>
+// int main(){
+//     int num, a, b, ch;
+//     printf("enter value of num = ");
+//     scanf("%d",&num);
+//     printf("enetr value of a = ");
+//     scanf("%d",&a);
+//     printf("enter value of b = ");
+//     scanf("%d",&b);
+//     printf("enter any choice between 1 to 5 = ");
+//     scanf("%d",&ch);
+//     switch(ch){
+//         case 1:
+//         if(num % 2 == 0){
+//             printf("Even number");
+//         }
+//         else{
+//             printf("Odd number");
+//         }
+//         break;
+
+//         case 2:
+//         if(num > 0){
+//             printf("Positive number");
+//         }
+//         else if(num < 0){
+//             printf("Negative number");
+//         }
+//         else{
+//             printf("Zero");
+//         }
+//         break;
+
+//         case 3:
+//         if(num % 7 == 0){
+//             printf("Buzz number");
+//         }
+//         else if(num % 10 == 7){
+//             printf("Buzz number");
+//         }
+//         else{
+//             printf("Not buzz number");
+//         }
+//         break;
+
+//         case 4:
+//         if(num == 1){
+//             printf("Binary number");
+//         }
+//         else if(num == 0){
+//             printf("Binary number");
+//         }
+//         else{
+//             printf("Not binary number");
+//         }
+//         break;
+
+//         case 5:
+//         if(a>b){
+//             printf("a is largest");
+//         }
+//         else {
+//             printf("b is largest");
+//         }
+//         break;
+
+//         default:
+//         printf("Default case");
+//         break;
+//     }
+//     return 0;
+// }
+
+// #include<stdio.h>
+// int main(){
+//     int n;
+//     printf("enter value of n ");
+//     scanf("%d",&n);
+//     switch(n){
+//         case 1:
+//             if(n>0){
+//         printf("Positive number"); 
+//             }
+//         else if(n<0){
+//             printf("negative number");
+//             break;
+
+//             case 3:
+//             else{
+//             printf("Zero");
+//             break;
+//             }
+//         }
+//     }
+// }

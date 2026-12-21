@@ -1,0 +1,169 @@
+// even and odd number :-
+// #include<stdio.h>
+// int main(){
+//     int n;
+//     printf("enter value of n =");
+//     scanf("%d",&n);
+//     if(n%2==0){
+//         printf("even number");
+//     }
+//     else{
+//         printf("odd number");
+//     }
+//     return 0;
+// }
+
+// Binary or not binary number :-
+// #include<stdio.h>
+// int main(){
+//     int n;
+//     printf("enter value of n =");
+//     scanf("%d",&n);
+//     if(n ==0){
+//         printf("binary number");
+//     }
+//         else if(n==1){
+//             printf("binary number");
+//         }
+//     else{
+//         printf("not binary number");
+//     }
+//     return 0;
+// }
+
+// Buzz or notbuzz number :-
+// #include<stdio.h>
+// int main(){
+//     int n;
+//     printf("enter value of n =");
+//     scanf("%d",&n);
+//     if(n%7==0){
+//         printf("buzz number");
+//     }
+//     else if(n%10==7){
+//         printf("buzz number");
+//     }
+//     else{
+//         printf("not buzz number");
+//     }
+//     return 0;
+//         }
+// Leap year or not :-
+// #include<stdio.h>
+// int main(){
+//     int year;
+//     printf("enter value of year =");
+//     scanf("%d",&year);
+//     if(year%4==0){
+//         printf("leap year");
+//     }
+//     else if(year%400==0){
+//         printf("leap year");
+//     }
+//     else if(year%100!=0){
+//         printf("not leap year");
+//     }
+//     else{
+//         printf("not leap year");
+//     }
+//     return 0;
+// }
+
+// Positive and negative :-
+// #include<stdio.h>
+// int main(){
+//     int n;
+//     printf("enter value of n =");
+//     scanf("%d",&n);
+//     if(n>0){
+//         printf("positive number");
+//     }
+//     else if(n<0){
+//         printf("negative number");
+//     }
+//     else{
+//         printf("zero ");
+//     }
+//     return 0;
+// }
+
+// Eligibility for voting :-
+// #include<stdio.h>
+// int main(){
+//     int n ;
+//     printf("enter value of n=");
+//     scanf("%d",&n);
+//     if(n>=18){
+//         printf("eligible for voting");
+//     }
+//     else {
+//         printf("not eligible for voting");
+//     }
+//     return 0;
+// }
+    
+// Perfect number or not :-
+// #include<stdio.h>
+// int main(){
+//     int n, i = 1, sum =0;
+//     printf("enter value of n = ");
+//     scanf("%d",&n);
+//     while(i<n){
+//         if(n%i==0){
+//             sum = sum + i;
+//         }
+//         i++;
+//     }
+//     if(sum == i){
+//         printf("Perfect number");
+//     }
+//     else{
+//         printf("Not Perfect Number");
+//     }
+//     return 0;
+// }
+
+// Happy number :-
+// #include<stdio.h>
+// int main(){
+//     int n, rem;
+//     printf("enter the value of n = ");
+//     scanf("%d",&n);
+//     while(n !=1 && n !=4){
+//         int sum =0;
+//         while(n>0){
+//             rem = n % 10;
+//             sum = sum + (rem * rem);
+//             n =  n /10;
+//         }
+//         n = sum ;
+//     }
+//     if(n == 1){
+//         printf("Happy number");
+//     }
+//     else{
+//         printf("Not Happy Number");
+//     }
+//     return 0;
+// }
+
+// SPY number or not :-
+// #include<stdio.h>
+// int main(){
+//     int n, rem, sum =0, mul=1;
+//     printf("enter value of n =");
+//     scanf("%d",&n);
+//     while(n>0){
+//         rem = n%10;
+//         sum = sum + rem;
+//         mul = mul * rem;
+//         n = n/10;
+//     }
+//     if(sum == mul){
+//         printf("SPY number");
+//     }
+//     else{
+//         printf("Not SPY number");
+//     }
+//     return 0;
+// }

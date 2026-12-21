@@ -1,0 +1,119 @@
+// simple Programme in C language :-
+// #include<stdio.h>
+// int main(){
+//     printf("Hello World");
+//     return 0;
+// }
+
+// sum od 2 numbers :-
+// #include<stdio.h>
+// int main(){
+//     int a, b, sum;
+//     a=2;
+//     b=5;
+//     sum = a+b;
+//     printf("value of sum is %d",sum);
+//     return 0;
+// }
+
+// multiply of 2 numbers
+// #include<stdio.h>
+// int main(){
+//     int a, b, multiply;
+//     a =6;
+//     b = 7;
+//     multiply = a * b;
+//     printf("value of multiply of a and b %d",multiply);
+//     return 0;
+// }
+
+// modlus of 2 numbers
+// #include<stdio.h>
+// int main(){
+//     int a, b, modlus;
+//     a = 85;
+//     b=4;
+//     modlus = a % b;
+//     printf("value of modlus of a and b %d",modlus);
+//     return 0;
+// }
+
+// area of square 
+// #include<stdio.h>
+// int main(){
+//     int a, square;
+//     a = 5;
+//     square = a*a;
+//     printf("value of area of square is = %d",square);
+//     return 0;
+// }
+
+// 2nd method
+// #include<stdio.h>
+// int main(){
+//     int a, square;
+//     printf("enter value of a =");
+//     scanf("%d",&a);
+//     square = a*a;
+//     printf("value of area of square is = %d",square);
+//     return 0;
+// }
+
+// perimeter of square
+// #include<stdio.h>
+// int main(){
+//     int a, n = 4, perimeter;
+//     printf("enter value of a=");
+//     scanf("%d",&a);
+//     perimeter = n*a;
+//     printf("value of perimeter of square = %d",perimeter);
+//     return 0;
+// }
+
+// area of rectangle
+// #include<stdio.h>
+// int main(){
+//     int a,b,area_of_rectangle;
+//     printf("enter value of a=");
+//     scanf("%d",&a);
+//     printf("enter value of b =");
+//     scanf("%d",&b);
+//     area_of_rectangle = a * b;
+//     printf("area_of_rectangle is =%d",area_of_rectangle);
+//     return 0;
+// }
+
+// perimeter of rectangle
+// #include<stdio.h>
+// int main(){
+//     int a, b, perimeter;
+//     printf("enter value of a = ");
+//     scanf("%d",&a);
+//     printf("enter value of b =");
+//     scanf("%d",&b);
+//     perimeter = 2 * (a + b);
+//     printf("perimeter of rectangle is = %d",perimeter);
+//     return 0;
+// }
+
+// area of circle
+// #include<stdio.h>
+// int main(){
+//     int pie = 3.14, r, area;
+//     printf("enter value of r =");
+//     scanf("%d",&r);
+//     area = pie * r * r;
+//     printf("value of area of circle = %d", area);
+//     return 0;
+// }
+
+// circumference of circle
+// #include<stdio.h>
+// int main(){
+//     int pie = 3.14, r, c;
+//     printf("enter value of r =");
+//     scanf("%d",&r);
+//     c = pie * r * r;
+//     printf("value of cicumference of circle is =%d",c);
+//     return 0;
+// }
