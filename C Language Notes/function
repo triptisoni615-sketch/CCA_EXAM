@@ -72,4 +72,40 @@
 //         }
 
 
+// #include<stdio.h>
+// int sum (int a, int b);
+// int sum(int a, int b){
+//     return a + b;
+// }
+// int sub (int a, int b);
+// int sub (int a, int b){
+//     return  a - b;
+// }
+// int main(){
+//     printf("sum of a and b = %d\n",sum(77,98));
+//     printf("sub of a and b = %d\n",sub(80,34));
+//     return 0;
+// }
+
+// #include<stdio.h>
+// int mul (int a, int b);
+// int mul(int a, int b){
+//     return a * b;
+// }
+// int div (int a, int b);
+// int div (int a, int b){
+//     return  a / b;
+// }
+// int mod(int a, int b);
+// int mod (int a, int b){
+//     return a % b;
+// }
+// int main(){
+//     printf("mul of a and b = %d\n",mul(12,5));
+//     printf("div of a and b = %d\n",div(15,3));
+//     printf("mod of a and b = %d\n",mod(20,4));
+//     return 0;
+// }
+
+
 
