@@ -1,0 +1,75 @@
+// Function :-
+// Functions is past of programme that performmes a specific task.
+
+// Parts of Function :-
+// 1. function initilization : int name ();
+// 2. function defination : int hello(){
+//                                return 0;
+//                                     }
+// 3. function calling : hello();
+
+// Type of function :-
+// 1. Predefine function :-
+// * A function that is already define.
+// e.g :- Printf(), scanf()
+//          |         |
+//       To print   input
+//        input     user
+// 2. Userdefine :-
+// * A function that is define by user.
+// e.g :- sum, sub, mul, div, mod, etc.
+
+// Note :-
+// * In a programme there can be only one function.
+// * One function call many time.
+// e.g :- function increase reuseblity.
+
+// Parameters / Arguments :-
+// Parameter -
+// 1. Formal values.
+// 2. It is given in the function's initilization.
+
+// Argument -
+// 1. Actual values.
+// 2. It is given in function calling.
+
+
+// write a function of sum and sub of a and b :-
+// #include<stdio.h>
+// int sum (int a, int b);
+// int sum(int a, int b){
+//     return a + b;
+// }
+// int sub (int a, int b);
+// int sub (int a, int b){
+//     return  a - b;
+// }
+// int main(){
+//     printf("sum of a and b = %d\n",sum(77,98));
+//     printf("sub of a and b = %d\n",sub(80,34));
+//     return 0;
+// }
+
+
+// swapping with 3rd variable :-
+// #include<stdio.h>
+//     int swapping(int a, int b, int c);
+//     int swapping(int a, int b, int c){
+
+//         printf("before swapping = \n");
+//         printf("value of a = %d\n",a);
+//         printf("value of b = %d\n",b);
+//         c=a;
+//         a= b;
+//         b=c;
+//         printf("after swapping\n");
+//         printf("value of a = %d\n",a);
+//         printf("value of b = %d\n",b);
+//     }
+//         int main(){
+//             swapping(2,4,5);
+//             return 0;
+//         }
+
+
+
